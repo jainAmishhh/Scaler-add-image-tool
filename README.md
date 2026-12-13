@@ -12,7 +12,7 @@ Uploading 20 screenshots for cue cards through the `public-asset` tool is time-c
 - Scaler admin access to https://www.scaler.com/admin/add_files/public-asset
 
 ## Download and setup
-1. In this repo, open `scaler-bulk-upload-team-v1.2.zip` and click **Download raw file**.
+1. In this repo, open `scaler-bulk-upload-team-v1.3.zip` and click **Download raw file**.
 2. Unzip it into a folder you will keep (deleting the folder removes the extension).
 3. Open `chrome://extensions` (or `brave://extensions`).
 4. Turn on **Developer mode**.
@@ -35,5 +35,3 @@ Uploading 20 screenshots for cue cards through the `public-asset` tool is time-c
 ## Update
 Replace the files in your folder with the new version, click reload on the extensions page, then refresh the Scaler page.
 
-## Problems
-If the button is missing, refresh the page and check the extension is enabled. For feedbacks or issues, mail me at oshika.jain@scaler.com or DM on slack.
